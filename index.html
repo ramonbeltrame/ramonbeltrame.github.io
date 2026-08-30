@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BELTRAME.DEV | Programas, automações e sites sob medida</title>
   <meta name="description" content="Programas, automações e sites sob medida para lojas, clínicas, mercados e empresas organizarem a rotina, economizarem tempo e crescerem.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#071522">
   <link rel="canonical" href="https://beltramedev.com.br/">
 
@@ -32,10 +32,12 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": "https://beltramedev.com.br/#business",
     "name": "BELTRAME.DEV",
     "url": "https://beltramedev.com.br/",
     "description": "Programas, automações e sites sob medida para lojas, clínicas, mercados e empresas.",
     "image": "https://beltramedev.com.br/assets/social-preview-beltrame-dev.png",
+    "logo": "https://beltramedev.com.br/assets/logo-mark-beltrame-dev.png",
     "email": "ramon.beltrame@hotmail.com",
     "telephone": "+55-19-99579-4210",
     "founder": {
@@ -48,9 +50,32 @@
       "addressRegion": "SP",
       "addressCountry": "BR"
     },
-    "areaServed": {
-      "@type": "Country",
-      "name": "Brasil"
+    "areaServed": [
+      { "@type": "City", "name": "Piracicaba" },
+      { "@type": "City", "name": "Limeira" },
+      { "@type": "City", "name": "Rio Claro" },
+      { "@type": "City", "name": "Americana" },
+      { "@type": "City", "name": "Santa Bárbara d'Oeste" },
+      { "@type": "City", "name": "Campinas" },
+      { "@type": "Country", "name": "Brasil" }
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Soluções digitais sob medida",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Programas para empresas", "url": "https://beltramedev.com.br/programas-para-empresas/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automação de processos", "url": "https://beltramedev.com.br/automacao-de-processos/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas para clínicas", "url": "https://beltramedev.com.br/sistemas-para-clinicas/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas para lojas e mercados", "url": "https://beltramedev.com.br/sistemas-para-lojas-e-mercados/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas de produção", "url": "https://beltramedev.com.br/sistemas-de-producao/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de sites e landing pages", "url": "https://beltramedev.com.br/criacao-de-sites-e-landing-pages/" } }
+      ]
     }
   }
   </script>
@@ -888,6 +913,20 @@
       margin-top: 0.7rem;
       color: rgba(255, 255, 255, 0.48);
       font-size: 0.9rem;
+    }
+
+    .outcome-card .outcome-link {
+      display: inline-flex;
+      margin-top: 1rem;
+      color: var(--cyan-400);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .outcome-card .outcome-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
 
     .project-tag {
@@ -1815,7 +1854,7 @@
             </div>
             <h3>Programas para organizar o negócio</h3>
             <p>Atendimento, agenda, clientes, estoque, vendas, produção, financeiro e documentos reunidos em um programa feito para sua rotina.</p>
-            <a href="#contato">Quero organizar meu negócio <span aria-hidden="true">→</span></a>
+            <a href="/programas-para-empresas/">Conhecer programas para empresas <span aria-hidden="true">→</span></a>
           </article>
 
           <article class="service-card" data-reveal data-delay="1">
@@ -1824,7 +1863,7 @@
             </div>
             <h3>Automação de tarefas repetitivas</h3>
             <p>Planilhas, mensagens, documentos e relatórios podem ser preparados automaticamente, reduzindo erros e economizando tempo.</p>
-            <a href="#contato">Quero ganhar tempo <span aria-hidden="true">→</span></a>
+            <a href="/automacao-de-processos/">Conhecer automação de processos <span aria-hidden="true">→</span></a>
           </article>
 
           <article class="service-card" data-reveal data-delay="2">
@@ -1833,7 +1872,7 @@
             </div>
             <h3>Sites e páginas de vendas</h3>
             <p>Sites profissionais e páginas de vendas, também chamadas de landing pages, para apresentar seu trabalho e atrair novos clientes.</p>
-            <a href="#contato">Quero divulgar meu negócio <span aria-hidden="true">→</span></a>
+            <a href="/criacao-de-sites-e-landing-pages/">Conhecer sites e páginas de vendas <span aria-hidden="true">→</span></a>
           </article>
 
           <article class="service-card" data-reveal>
@@ -1842,7 +1881,7 @@
             </div>
             <h3>Melhorias e conexões</h3>
             <p>Também posso melhorar o que você já usa ou conectar programas, planilhas, pagamentos e outras ferramentas para evitar trabalho manual.</p>
-            <a href="#contato">Quero melhorar o que já tenho <span aria-hidden="true">→</span></a>
+            <a href="/automacao-de-processos/">Conhecer melhorias e conexões <span aria-hidden="true">→</span></a>
           </article>
         </div>
       </div>
@@ -1863,21 +1902,25 @@
             <span class="project-tag">SISTEMAS PARA CLÍNICAS</span>
             <h3>Atendimento e gestão em um só lugar</h3>
             <p>Pacientes, agenda, prontuários, documentos, recibos, financeiro e relatórios organizados em um programa completo.</p>
+            <a class="outcome-link" href="/sistemas-para-clinicas/">Ver sistemas para clínicas →</a>
           </article>
           <article class="outcome-card" data-reveal data-delay="1">
             <span class="project-tag">CONTROLE DE PRODUÇÃO</span>
             <h3>Acompanhamento do início ao fim</h3>
             <p>Etapas, pedidos, quantidades, responsáveis e prazos visíveis para reduzir atrasos e melhorar o controle.</p>
+            <a class="outcome-link" href="/sistemas-de-producao/">Ver sistemas de produção →</a>
           </article>
           <article class="outcome-card" data-reveal data-delay="2">
             <span class="project-tag">AUTOMAÇÕES EMPRESARIAIS</span>
             <h3>Tarefas executadas automaticamente</h3>
             <p>Planilhas, mensagens, documentos e relatórios preparados com menos trabalho manual e menos chance de erro.</p>
+            <a class="outcome-link" href="/automacao-de-processos/">Ver automações empresariais →</a>
           </article>
           <article class="outcome-card" data-reveal>
             <span class="project-tag">SITES E LANDING PAGES</span>
             <h3>Presença profissional na internet</h3>
             <p>Sites e páginas de vendas para apresentar negócios, divulgar campanhas e receber contatos de novos clientes.</p>
+            <a class="outcome-link" href="/criacao-de-sites-e-landing-pages/">Ver sites e landing pages →</a>
           </article>
         </div>
 
