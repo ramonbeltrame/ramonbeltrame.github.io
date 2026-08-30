@@ -34,7 +34,10 @@
     <g aria-label="BELTRAME.DEV">
       <rect width="76" height="76" rx="22" fill="#0D2233" stroke="#21D4E8" stroke-opacity=".55" stroke-width="2"/>
       <rect x="8" y="8" width="60" height="60" rx="17" fill="none" stroke="#21D4E8" stroke-opacity=".13"/>
-      <path d="M23 20h20c10 0 16 5 16 13 0 5-2 8-7 10 6 2 9 6 9 12 0 10-7 15-19 15H23V20Zm12 11v10h8c4 0 6-2 6-5s-2-5-6-5h-8Zm0 19v10h9c4 0 7-2 7-5 0-4-3-5-7-5h-9Z" fill="#21D4E8"/>
+      <g transform="translate(12 10) scale(1.35)" fill="#21D4E8">
+<rect x="8" y="6" width="9.5" height="30" rx="2.2"/>
+        <path d="M15 6h11c6.3 0 10 3.1 10 8 0 3-1.6 5.3-4.2 6.7 3.5 1.2 5.2 3.7 5.2 7.1 0 5.5-4.2 8.2-11 8.2H15v-7h10.6c2.6 0 4-.7 4-2.1 0-1.4-1.4-2.1-4-2.1H15v-7h10c2.3 0 3.6-.7 3.6-2 0-1.3-1.3-2-3.6-2H15V6Z" fill-rule="evenodd"/>
+      </g>
       <circle cx="64" cy="64" r="6" fill="#21D4E8" stroke="#071522" stroke-width="2"/>
       <text x="100" y="50" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="750" letter-spacing=".6">BELTRAME<tspan fill="#21D4E8">.</tspan>DEV</text>
     </g>
