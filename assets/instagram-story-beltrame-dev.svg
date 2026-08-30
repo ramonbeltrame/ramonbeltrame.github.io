@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">BELTRAME.DEV — Programas feitos para o seu negócio</title>
+  <desc id="desc">Arte para Instagram Stories apresentando programas, automações e sites para lojas, clínicas, mercados e empresas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="0" x2="980" y2="1920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#04101A"/>
+      <stop offset="0.58" stop-color="#071522"/>
+      <stop offset="1" stop-color="#0B2638"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(900 260) rotate(113) scale(660 590)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21D4E8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#21D4E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="112" y1="820" x2="970" y2="1530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102A3C"/>
+      <stop offset="1" stop-color="#0A1B2A"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="26" stdDeviation="34" flood-color="#000814" flood-opacity=".4"/>
+    </filter>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#21D4E8" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#glow)"/>
+  <rect width="1080" height="1920" fill="url(#grid)"/>
+  <circle cx="1050" cy="390" r="320" fill="none" stroke="#21D4E8" stroke-opacity=".08" stroke-width="2"/>
+  <circle cx="1050" cy="390" r="440" fill="none" stroke="#21D4E8" stroke-opacity=".04" stroke-width="2"/>
+
+  <!-- Safe-area content: y=150..1740 -->
+  <g transform="translate(86 150)">
+    <g aria-label="BELTRAME.DEV">
+      <rect width="76" height="76" rx="22" fill="#0D2233" stroke="#21D4E8" stroke-opacity=".55" stroke-width="2"/>
+      <rect x="8" y="8" width="60" height="60" rx="17" fill="none" stroke="#21D4E8" stroke-opacity=".13"/>
+      <path d="M23 20h20c10 0 16 5 16 13 0 5-2 8-7 10 6 2 9 6 9 12 0 10-7 15-19 15H23V20Zm12 11v10h8c4 0 6-2 6-5s-2-5-6-5h-8Zm0 19v10h9c4 0 7-2 7-5 0-4-3-5-7-5h-9Z" fill="#21D4E8"/>
+      <circle cx="64" cy="64" r="6" fill="#21D4E8" stroke="#071522" stroke-width="2"/>
+      <text x="100" y="50" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="750" letter-spacing=".6">BELTRAME<tspan fill="#21D4E8">.</tspan>DEV</text>
+    </g>
+
+    <g transform="translate(0 158)">
+      <rect width="580" height="52" rx="26" fill="#21D4E8" fill-opacity=".11" stroke="#21D4E8" stroke-opacity=".35"/>
+      <text x="28" y="35" fill="#7CEAF4" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="1.2">PROGRAMAS • AUTOMAÇÕES • SITES</text>
+    </g>
+
+    <text x="0" y="330" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="93" font-weight="800" letter-spacing="-4">
+      <tspan x="0" dy="0">Programas feitos</tspan>
+      <tspan x="0" dy="105">para o </tspan><tspan fill="#21D4E8">seu negócio</tspan>
+    </text>
+
+    <text x="0" y="590" fill="#AFC0CD" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="500">
+      <tspan x="0">Para lojas, clínicas, mercados e empresas.</tspan>
+      <tspan x="0" dy="52">Soluções criadas para facilitar sua rotina.</tspan>
+    </text>
+
+    <g transform="translate(0 738)" filter="url(#shadow)">
+      <rect width="908" height="226" rx="34" fill="url(#card)" stroke="#21D4E8" stroke-opacity=".2" stroke-width="2"/>
+      <rect x="34" y="43" width="112" height="112" rx="30" fill="#21D4E8" fill-opacity=".11"/>
+      <path d="M66 75h48v46H66zM76 89h28M76 101h19M78 132h24" fill="none" stroke="#21D4E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="180" y="86" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="750">Organização e controle</text>
+      <text x="180" y="137" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">Agenda, vendas, estoque, produção,</text>
+      <text x="180" y="176" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">financeiro e documentos em um só lugar.</text>
+    </g>
+
+    <g transform="translate(0 990)" filter="url(#shadow)">
+      <rect width="908" height="226" rx="34" fill="url(#card)" stroke="#21D4E8" stroke-opacity=".2" stroke-width="2"/>
+      <rect x="34" y="43" width="112" height="112" rx="30" fill="#21D4E8" fill-opacity=".11"/>
+      <path d="m99 63-34 51h30l-6 49 37-57H96z" fill="none" stroke="#21D4E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="180" y="86" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="750">Automação de tarefas</text>
+      <text x="180" y="137" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">Menos trabalho repetitivo, menos erros</text>
+      <text x="180" y="176" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">e mais tempo para cuidar do seu negócio.</text>
+    </g>
+
+    <g transform="translate(0 1242)" filter="url(#shadow)">
+      <rect width="908" height="226" rx="34" fill="url(#card)" stroke="#21D4E8" stroke-opacity=".2" stroke-width="2"/>
+      <rect x="34" y="43" width="112" height="112" rx="30" fill="#21D4E8" fill-opacity=".11"/>
+      <circle cx="90" cy="99" r="34" fill="none" stroke="#21D4E8" stroke-width="5"/>
+      <path d="M56 99h68M90 65c10 10 14 22 14 34s-4 24-14 34c-10-10-14-22-14-34s4-24 14-34Z" fill="none" stroke="#21D4E8" stroke-width="4"/>
+      <text x="180" y="86" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="750">Sites e páginas de vendas</text>
+      <text x="180" y="137" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">Apresente seu trabalho, atraia clientes</text>
+      <text x="180" y="176" fill="#9FB2C0" font-family="Segoe UI, Arial, sans-serif" font-size="28">e transforme visitas em oportunidades.</text>
+    </g>
+
+    <g transform="translate(0 1520)">
+      <rect width="908" height="142" rx="34" fill="#21D4E8"/>
+      <text x="42" y="55" fill="#04101A" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700">CONTE O QUE PRECISA MELHORAR</text>
+      <text x="42" y="105" fill="#04101A" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">beltramedev.com.br</text>
+      <text x="866" y="58" text-anchor="end" fill="#04101A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">WHATSAPP</text>
+      <text x="866" y="105" text-anchor="end" fill="#04101A" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="800">(19) 99579-4210</text>
+    </g>
+  </g>
+</svg>
