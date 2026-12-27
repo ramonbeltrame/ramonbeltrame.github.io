@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="#17181c" font-family="Arial, sans-serif">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="210%" height="210%"><feDropShadow dx="6" dy="18" stdDeviation="16" flood-opacity=".22"/></filter>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" opacity=".13"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0h34" stroke="#fff" stroke-width="1.5" fill="none" opacity=".46"/></pattern>
+ </defs>
+<path d="M0 0h720v520H0z" fill="#86c2e5"/>
+<g stroke="#d1f4ff" stroke-width="3" fill="none" opacity=".7"><ellipse cx="374" cy="254" rx="200" ry="66" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="223" ry="82" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="246" ry="98" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="269" ry="114" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="292" ry="130" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="315" ry="146" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="338" ry="162" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="361" ry="178" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="384" ry="194" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="407" ry="210" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="430" ry="226" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="453" ry="242" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="476" ry="258" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="499" ry="274" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="522" ry="290" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="545" ry="306" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="568" ry="322" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="591" ry="338" transform="rotate(-35 374 254)"/><ellipse cx="374" cy="254" rx="614" ry="354" transform="rotate(-35 374 254)"/></g>
+<g transform="translate(42 65) rotate(-5 335 205)" filter="url(#shadow)">
+ <rect fill="#16191f" stroke="#52545b" stroke-width="4" width="652" height="409" rx="22"/>
+ <path d="M36 52v-14l12-6v20zm16 0v-19l12-6v25zm16 0v-24l12-6v30z" fill="#c6fc81"/>
+ <text x="97" y="51" font-size="27" letter-spacing="-1" fill="white" font-weight="bold">Produção</text>
+ <text x="615" y="48" text-anchor="end" font-size="19" fill="#b8bdc3">Turno A</text>
+ <rect x="27" y="81" width="376" height="302" fill="#25292f" rx="11"/>
+ <rect x="418" y="81" width="206" height="302" fill="#25292f" rx="11"/>
+ <text x="48" y="123" font-size="21" fill="#e1e6ee">Peças por hora</text>
+ <text x="46" y="180" font-size="50" font-weight="bold" fill="#eee">1.072</text>
+ <text x="195" y="179" font-size="20" fill="#dedee3">peças</text>
+ <path d="M49 218H381M49 265H381M49 312H381" stroke="#414248" stroke-width="1.5"/><rect fill="#faad5f" x="50" y="254.60000000000002" width="19" height="86.39999999999999" rx="4"/><rect fill="#c2fb79" x="78" y="245.0" width="19" height="96.0" rx="4"/><rect fill="#c2fb79" x="106" y="230.60000000000002" width="19" height="110.39999999999999" rx="4"/><rect fill="#faad5f" x="134" y="259.4" width="19" height="81.6" rx="4"/><rect fill="#faad5f" x="162" y="247.4" width="19" height="93.6" rx="4"/><rect fill="#c2fb79" x="190" y="222.2" width="19" height="118.8" rx="4"/><rect fill="#c2fb79" x="218" y="239.0" width="19" height="102.0" rx="4"/><rect fill="#c2fb79" x="246" y="216.2" width="19" height="124.8" rx="4"/><rect fill="#c2fb79" x="274" y="204.20000000000002" width="19" height="136.79999999999998" rx="4"/><rect fill="#c2fb79" x="302" y="243.8" width="19" height="97.2" rx="4"/><rect fill="#c2fb79" x="330" y="229.4" width="19" height="111.6" rx="4"/><rect fill="#c2fb79" x="358" y="213.8" width="19" height="127.19999999999999" rx="4"/>
+ <text x="521" y="123" font-size="21" fill="#e1e6ee" text-anchor="middle">Meta do turno</text>
+ <circle cx="521" cy="234" r="72" fill="none" stroke="#474b55" stroke-width="16"/>
+ <circle cx="521" cy="234" r="72" fill="none" stroke="#c2fb79" stroke-width="16" stroke-linecap="round" stroke-dasharray="404 452" transform="rotate(-90 521 234)"/>
+ <text x="521" y="246" fill="white" text-anchor="middle" font-weight="bold" font-size="40">89%</text>
+ <text x="521" y="352" fill="#e1e6ee" font-size="20" text-anchor="middle">1.200 peças</text>
+</g>
+</svg>

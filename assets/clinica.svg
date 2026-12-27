@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="#17181c" font-family="Arial, sans-serif">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="210%" height="210%"><feDropShadow dx="6" dy="18" stdDeviation="16" flood-opacity=".22"/></filter>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" opacity=".13"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0h34" stroke="#fff" stroke-width="1.5" fill="none" opacity=".46"/></pattern>
+ </defs>
+<path fill="#b9b4f3" d="M0 0H720V520H0z"/>
+<circle cx="588" cy="352" r="324" fill="#cbc7fb"/><circle cx="108" cy="42" r="171" fill="#d8d6ff"/>
+<g transform="translate(96 53) rotate(6 263 190)" filter="url(#shadow)">
+ <rect x="15" y="20" fill="#574c80" width="526" height="410" rx="24"/>
+ <rect x="8" y="11" fill="#dcd4f8" width="526" height="410" rx="24"/>
+ <rect fill="#fffdfb" width="526" height="410" rx="24"/>
+ <g fill="#282041"><text x="33" y="61" font-size="35" font-family="Georgia,serif" font-weight="bold">Agenda da clínica</text>
+ <path d="M464 29v31m-16-16h32" stroke="#624b8d" stroke-width="4" stroke-linecap="round"/><text x="57" y="113" text-anchor="middle" font-size="17" fill="#6b6474">SEG</text>
+ <rect x="34" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="57" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">10</text><text x="125" y="113" text-anchor="middle" font-size="17" fill="#6b6474">TER</text>
+ <rect x="102" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="125" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">11</text><text x="193" y="113" text-anchor="middle" font-size="17" fill="#6b6474">QUA</text>
+ <rect x="170" y="126" width="46" height="46" fill="#62459d" rx="23"/>
+ <text x="193" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#fff">12</text><text x="261" y="113" text-anchor="middle" font-size="17" fill="#6b6474">QUI</text>
+ <rect x="238" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="261" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">13</text><text x="329" y="113" text-anchor="middle" font-size="17" fill="#6b6474">SEX</text>
+ <rect x="306" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="329" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">14</text><text x="397" y="113" text-anchor="middle" font-size="17" fill="#6b6474">SÁB</text>
+ <rect x="374" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="397" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">15</text><text x="465" y="113" text-anchor="middle" font-size="17" fill="#6b6474">DOM</text>
+ <rect x="442" y="126" width="46" height="46" fill="#fffdfb" rx="23"/>
+ <text x="465" y="156" text-anchor="middle" font-weight="bold" font-size="21" fill="#292439">16</text>
+ <path d="M35 192h456" stroke="#98959a" opacity=".4"/>
+ <text x="34" y="258" font-size="23">09:00</text><text x="34" y="349" font-size="23">10:00</text>
+ <rect x="130" y="212" width="365" height="75" rx="12" fill="#e4ddfc"/>
+ <rect x="130" y="304" width="365" height="75" rx="12" fill="#def2e9"/>
+ <path d="M146 229v41" stroke="#6a47a0" stroke-width="4"/><path d="M146 321v41" stroke="#33846a" stroke-width="4"/>
+ <text x="166" y="258" font-size="23" font-weight="bold">Sessão presencial</text>
+ <text x="166" y="349" font-size="23" font-weight="bold">Atendimento online</text>
+ <path d="M435 249l9 10 19-21M435 341l9 10 19-21" stroke="#44345d" stroke-width="4" fill="none" stroke-linecap="round"/>
+ </g>
+</g>
+</svg>

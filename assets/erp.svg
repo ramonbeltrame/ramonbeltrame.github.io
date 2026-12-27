@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="#17181c" font-family="Arial, sans-serif">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="210%" height="210%"><feDropShadow dx="6" dy="18" stdDeviation="16" flood-opacity=".22"/></filter>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" opacity=".13"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0h34" stroke="#fff" stroke-width="1.5" fill="none" opacity=".46"/></pattern>
+ </defs>
+<path fill="#8ebbea" d="M0 0H720V520H0z"/><path fill="url(#grid)" d="M0 0H720V520H0z"/>
+<g transform="translate(85 61) rotate(-4 266 206)" filter="url(#shadow)">
+<rect width="516" height="388" rx="15" fill="white"/>
+<path fill="#18365a" d="M0 15Q0 0 15 0H501Q516 0 516 15V77H0Z"/>
+<g fill="#ffffff" font-size="27" font-weight="bold"><text x="79" y="49">Rotinas SAP</text></g>
+<path d="M27 28H56m-29 11h29m-29 11h29" stroke="white" stroke-width="4"/>
+<g fill="#173759"><rect x="24" y="99" width="465" height="73" rx="7" fill="#edf4fd"/><rect x="44" y="118" width="35" height="35" rx="18" fill="#1c62b4"/>
+<path d="M52 135l7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+<text x="96" y="144" font-size="24" font-weight="bold">Consulta de dados</text><rect x="24" y="190" width="465" height="73" rx="7" fill="#edf4fd"/><rect x="44" y="209" width="35" height="35" rx="18" fill="#1c62b4"/>
+<path d="M52 226l7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+<text x="96" y="235" font-size="24" font-weight="bold">Conferência</text><rect x="24" y="281" width="465" height="73" rx="7" fill="#edf4fd"/><rect x="44" y="300" width="35" height="35" rx="18" fill="#1c62b4"/>
+<path d="M52 317l7 7 13-15" fill="none" stroke="white" stroke-width="4"/>
+<text x="96" y="326" font-size="24" font-weight="bold">Exportação</text></g></g>
+<g fill="#ffea80" stroke="#192537" stroke-width="9" stroke-linejoin="round"><path d="M605 208l-124 150h73l-25 101 134-165h-76Z"/></g>
+</svg>

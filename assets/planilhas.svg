@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="#17181c" font-family="Arial, sans-serif">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="210%" height="210%"><feDropShadow dx="6" dy="18" stdDeviation="16" flood-opacity=".22"/></filter>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" opacity=".13"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0h34" stroke="#fff" stroke-width="1.5" fill="none" opacity=".46"/></pattern>
+ </defs>
+<path fill="#dce984" d="M0 0H720V520H0z"/><path fill="url(#dots)" d="M0 0H720V520H0z"/>
+<g transform="translate(90 52) rotate(6 273 211)" filter="url(#shadow)">
+ <rect width="540" height="430" rx="19" fill="white"/>
+ <path d="M0 20Q0 0 20 0H520Q540 0 540 20V75H0Z" fill="#105939"/>
+ <circle fill="#c4ee94" cx="29" cy="37" r="8"/><circle fill="#c4ee94" cx="55" cy="37" r="8"/><circle fill="#c4ee94" cx="81" cy="37" r="8"/>
+ <text x="268" y="48" font-size="25" fill="white" text-anchor="middle" font-weight="bold">Pedidos.xlsx</text>
+ <path d="M0 76H540V132H60V430H0Z" fill="#ebf3ef"/>
+ <g fill="none" stroke="#b1c4bd" stroke-width="1.5">
+   <path d="M60 75V430M240 75V430M368 75V430M0 130H540M0 189H540M0 249H540M0 309H540M0 369H540"/>
+ </g>
+ <rect x="241" y="189" width="127" height="181" fill="#d9f1e4" stroke="#137143" stroke-width="4"/>
+ <g font-size="22" fill="#142f27" text-anchor="middle">
+ <text x="146" y="112">A</text><text x="305" y="112">B</text><text x="456" y="112">C</text><text x="31" y="168">1</text><text x="144" y="168">Produto</text><text x="305" y="168">Qtd.</text><text x="453" y="168">Total</text><text x="31" y="228">2</text><text x="144" y="228">Papel</text><text x="305" y="228">12</text><text x="453" y="228">R$ 240</text><text x="31" y="288">3</text><text x="144" y="288">Caneta</text><text x="305" y="288">10</text><text x="453" y="288">R$ 30</text><text x="31" y="348">4</text><text x="144" y="348">Lápis</text><text x="305" y="348">25</text><text x="453" y="348">R$ 50</text><text x="31" y="408">5</text><text x="144" y="408">Soma</text><text x="305" y="408">47</text><text x="453" y="408">R$ 320</text>
+ </g></g>
+<g transform="translate(450 290) rotate(-6)" filter="url(#shadow)"><rect width="163" height="149" rx="30" fill="#096745"/>
+ <text x="78" y="108" font-size="94" font-weight="bold" font-family="Georgia, serif" font-style="italic" fill="white" text-anchor="middle">fx</text></g>
+</svg>

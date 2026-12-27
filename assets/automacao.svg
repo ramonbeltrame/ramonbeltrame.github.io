@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" fill="#17181c" font-family="Arial, sans-serif">
+ <defs>
+  <filter id="shadow" x="-50%" y="-50%" width="210%" height="210%"><feDropShadow dx="6" dy="18" stdDeviation="16" flood-opacity=".22"/></filter>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" opacity=".13"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34V0h34" stroke="#fff" stroke-width="1.5" fill="none" opacity=".46"/></pattern>
+ </defs>
+<path d="M0 0h720v520H0z" fill="#ffb33d"/><path d="M0 0h720v520H0z" fill="url(#dots)"/>
+<path d="M-32 145Q215 48 460 190T771 139M2 470Q238 545 556 370Q645 316 790 342" fill="none" stroke="#ffe692" stroke-width="110" opacity=".55"/>
+<g transform="translate(30 24) rotate(-7 334 248)" filter="url(#shadow)">
+ <rect x="50" y="47" width="562" height="382" rx="14" stroke="#19191d" stroke-width="6" fill="#19191d"/>
+ <rect x="41" y="37" width="562" height="382" rx="14" stroke="#19191d" stroke-width="6" fill="#fcfbf4"/>
+ <path d="M42 94h561" stroke="#19191d" stroke-width="5"/>
+ <path d="M58 54h137m-137 10h137m-137 10h137m-137 10h137M451 54h92m-92 10h92m-92 10h92m-92 10h92" fill="none" stroke="#19191d" stroke-width="4"/>
+ <path d="M557 53h28v26h-28Z" fill="none" stroke="#19191d" stroke-width="4"/>
+ <text x="323" y="77" font-weight="700" font-size="28" text-anchor="middle">Automação</text>
+ <rect x="73" y="126" width="498" height="171" rx="3" fill="#c6ccb9" stroke="#19191d" stroke-width="5"/>
+ <path fill="#949a8c" d="M76 129h492v8H84v157h-8Z"/>
+ <g transform="translate(100 166) skewX(-4) scale(1.14)"><g transform="translate(0 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="1" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="1" d="M3 2v36l7 -5V10Z"/><path opacity="0.055" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g><g transform="translate(57 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="1" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="1" d="M3 2v36l7 -5V10Z"/><path opacity="0.055" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g><g transform="translate(144 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="1" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="1" d="M3 2v36l7 -5V10Z"/><path opacity="0.055" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g><g transform="translate(201 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="0.055" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="0.055" d="M3 2v36l7 -5V10Z"/><path opacity="1" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g><g transform="translate(288 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="1" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="1" d="M3 2v36l7 -5V10Z"/><path opacity="0.055" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g><g transform="translate(345 0)"><path opacity="1" d="M5 0h36l-7 7H12Z"/><path opacity="1" d="M43 2v36l-7 -5V10Z"/><path opacity="1" d="M43 42v36l-7 -8V47Z"/><path opacity="1" d="M5 80h36l-7 -7H12Z"/><path opacity="1" d="M3 42v36l7 -8V47Z"/><path opacity="1" d="M3 2v36l7 -5V10Z"/><path opacity="0.055" d="M5 40l7 -4h22l7 4-7 4H12Z"/></g>
+ <path d="M118 20h11v11h-11zm0 34h11v11h-11zm144-34h11v11h-11zm0 34h11v11h-11z"/></g>
+ <rect x="74" y="323" width="496" height="67" fill="#232323" rx="4"/>
+ <path d="M94 352l10 11 23-25" stroke="#fff" stroke-width="6" fill="none"/>
+ <text x="326" y="366" font-size="26" fill="#fff" font-weight="bold" text-anchor="middle">Processo concluído</text>
+</g>
+<path d="M642 74l35-39m-18 72 44-12m-91-59 6-22" stroke="#19191d" stroke-width="9" fill="none" stroke-linecap="round"/>
+</svg>
